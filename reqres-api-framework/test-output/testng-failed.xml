@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [ReqRes API Test Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Login API Tests(failed)">
+    <classes>
+      <class name="com.reqres.api.tests.LoginApiTests">
+        <methods>
+          <include name="testPositiveLogin"/>
+          <include name="testNegativeLogin_MissingPassword"/>
+          <include name="testNegativeLogin_InvalidEmail"/>
+        </methods>
+      </class> <!-- com.reqres.api.tests.LoginApiTests -->
+    </classes>
+  </test> <!-- Login API Tests(failed) -->
+</suite> <!-- Failed suite [ReqRes API Test Suite] -->

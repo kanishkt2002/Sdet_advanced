@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="5.77" tests="1" skipped="0" failures="0" errors="0">
+<testcase classname="SauceDemo E-commerce Website Testing" name="Complete purchase flow with valid credentials" time="5.493">
+<system-out><![CDATA[
+Given I navigate to SauceDemo website.......................................passed
+Then I should see the page title as "Swag Labs".............................passed
+When I login with username "standard_user" and password "secret_sauce"......passed
+Then I should be logged in successfully.....................................passed
+When I add multiple items to cart...........................................passed
+And I proceed to checkout...................................................passed
+And I provide checkout information..........................................passed
+And I click on finish.......................................................passed
+Then I should see the confirmation message "Thank you for your order!"......passed
+]]></system-out>
+</testcase>
+</testsuite>
